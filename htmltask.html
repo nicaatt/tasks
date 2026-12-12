@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baku Coffee House</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            padding: 0;
+        }
+        body {
+            background-color: #f4efe6;
+            color: #3b2b23;
+            padding: 20px;
+        }
+        header {
+            background-color: #4a3328;
+            color: #ffffff;
+            text-align: center;
+            padding: 25px 20px;
+            border-radius: 4px;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .coffee-cup {
+            background-color: #d49a37;
+            width: 35px;
+            height: 25px;
+            border-radius: 0 0 15px 15px;
+            position: relative;
+        }
+
+        .coffee-cup::before {
+            content: '';
+            position: absolute;
+            top: -6px;
+            left: 5px;
+            width: 25px;
+            height: 4px;
+            background-color: #d49a37;
+            border-radius: 2px;
+        }
+
+        .coffee-cup::after {
+            content: '';
+            position: absolute;
+            right: -10px;
+            top: 4px;
+            width: 8px;
+            height: 12px;
+            border: 3px solid #d49a37;
+            border-left: none;
+            border-radius: 0 10px 10px 0;
+        }
+
+        header h1 {
+            font-size: 42px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-style: italic;
+            font-size: 13px;
+            color: #d6cfc7;
+            letter-spacing: 0.5px;
+        }
+
+        .section-card {
+            background-color: #ffffff;
+            border: 1px solid #e0d6cc;
+            border-radius: 4px;
+            padding: 25px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+        }
+
+        .section-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #3b2b23;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-title::before {
+            content: '';
+            display: inline-block;
+            width: 4px;
+            height: 18px;
+            background-color: #d49a37;
+        }
+        .fonts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        .font-box {
+            background-color: #fcf8f2;
+            border: 1px solid #ebdccb;
+            padding: 15px;
+            border-radius: 3px;
+        }
+        .font-box .label {
+            font-size: 11px;
+            color: #7a6b60;
+            display: block;
+        }
+        .font-box .text {
+            font-size: 15px;
+        }
+        .style-section {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            font-size: 15px;
+        }
+        .style-normal { font-style: normal; }
+        .style-italic { font-style: italic; }
+        .style-bold { font-weight: bold; }
+        .style-caps { font-variant: small-caps; text-transform: uppercase; font-weight: bold; }
+        .menu-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 12px 0;
+            border-bottom: 1px dotted #e3d6cc;
+        }
+        .menu-item:last-child {
+            border-bottom: none;
+        }
+        .menu-left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 16px;
+        }
+        .menu-icon {
+            font-size: 18px;
+            width: 24px;
+            text-align: center;
+        }
+        .menu-price {
+            color: #d49a37;
+            font-weight: bold;
+            font-size: 16px;
+        }
+        .contact-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            font-size: 15px;
+        }
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .contact-icon {
+            color: #d49a37;
+            font-size: 16px;
+            width: 20px;
+            text-align: center;
+        }
+        .social-icons {
+            display: flex;
+            gap: 12px;
+        }
+        .social-btn {
+            background-color: #3b2b23;
+            color: #ffffff;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <div class="coffee-cup"></div>
+            <h1>Baku Coffee House</h1>
+        </div>
+        <p>FRESH COFFEE EVERY MORNING SINCE 2010</p>
+    </header>
+    <div class="section-card">
+        <div class="section-title">Part 1 — Font Families</div>
+        <div class="fonts-grid">
+            <div class="font-box">
+                <span class="label">"Times New Roman", serif</span>
+                <div class="text f-times">Fresh coffee every morning</div>
+            </div>
+            <div class="font-box">
+                <span class="label">Arial, sans-serif</span>
+                <div class="text f-arial">Fresh coffee every morning</div>
+            </div>
+            <div class="font-box">
+                <span class="label">"Courier New", monospace</span>
+                <div class="text f-courier">Fresh coffee every morning</div>
+            </div>
+            <div class="font-box">
+                <span class="label">Audiowide (Google Font)</span>
+                <div class="text f-audiowide">Fresh coffee every morning</div>
+            </div>
+        </div>
+
+        <div>
+            <div class="section-title">Font Style, Weight & Variant</div>
+            <div class="style-section">
+                <div><code>font-style: normal</code> &mdash; <span class="style-normal">Espresso</span></div>
+                <div><code>font-style: italic</code> &mdash; <span class="style-italic">Espresso</span></div>
+                <div><code>font-weight: bold</code> &mdash; <span class="style-bold">Espresso</span></div>
+                <div><code>FONT-VARIANT: SMALL-CAPS</code> &mdash; <span class="style-caps">Espresso</span></div>
+            </div>
+        </div>
+    </div>
+    <div class="section-card">
+        <div class="section-title">Part 2 Our Menu</div>
+        <div class="menu-item">
+            <div class="menu-left">
+                <span class="menu-icon"></span>
+                <span>Cappuccino</span>
+            </div>
+            <div class="menu-price">4.50 ₼</div>
+        </div>
+        <div class="menu-item">
+            <div class="menu-left">
+                <span class="menu-icon"></span>
+                <span>Azerbaijani Tea</span>
+            </div>
+            <div class="menu-price">3.00 ₼</div>
+        </div>
+        <div class="menu-item">
+            <div class="menu-left">
+                <span class="menu-icon"></span>
+                <span>Cheesecake</span>
+            </div>
+            <div class="menu-price">6.00 ₼</div>
+        </div>
+        <div class="menu-item">
+            <div class="menu-left">
+                <span class="menu-icon"></span>
+                <span>Ice Cream</span>
+            </div>
+            <div class="menu-price">3.50 ₼</div>
+        </div>
+    </div>
+
+    <!-- Part 3 -->
+    <div class="section-card">
+        <div class="section-title">Part 3 Contact Us</div>
+        <div class="contact-list">
+            <div class="contact-item">
+                <span class="contact-icon"></span>
+                <span>28 Nizami Street, Baku</span>
+            </div>
+            <div class="contact-item">
+                <span class="contact-icon"></span>
+                <span>+994 12 555 12 12</span>
+            </div>
+            <div class="contact-item">
+                <span class="contact-icon"></span>
+                <span>hello@bakucoffee.az</span>
+            </div>
+            <div class="contact-item">
+                <span class="contact-icon"></span>
+                <span>Every day 08:00 22:00</span>
+            </div>
+        </div>
+        <div class="social-icons">
+            <a href='' class="social-btn">f</a>
+            <a href='' class="social-btn">in</a>
+            <a href='' class="social-btn">t</a>
+            <a href='' class="social-btn">y</a>
+        </div>
+    </div>
+</body>
+</html>
