@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Task 10/10/2026</title>
+    <style>
+        .outline-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+        .outline-box {
+            width: 120px;
+            height: 60px;
+            background-color: #e8f5e9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+        }
+        .dotted {
+            outline: 5px dotted #000000;
+        }
+        .dashed {
+            outline: 5px dashed #000000;
+        }
+        .solid {
+            border: 5px solid #000000;
+        }
+        .double {
+            outline: 4px double #000000;
+        }
+        .groove {
+            border: 5px groove #000000;
+        }
+        .ridge {
+            border: 5px ridge #000000;
+        }
+        .inset {
+            border: 5px inset #000000;
+        }
+        .outset {
+            border: 5px outset #000000;
+        }
+        .box-model {
+            display: inline-block;
+            background-color: #ffcea0;
+            padding: 20px;
+        }
+        .border-box {
+            background-color: #c6d18f;
+            border: 5px solid #444;
+            padding: 25px;
+        }
+        .content {
+            width: 300px;
+            height: 80px;
+            background-color: #91b9c2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+        }
+        .team-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 30px;
+        }
+        .team-card {
+            width: 272px;
+            height: 322px;
+            padding: 8px;
+        }
+        .card-green {
+            border: 3px solid #00b878;
+        }
+        .card-blue {
+            border: 3px dashed #3399ff;
+        }
+        .card-orange {
+            border: 3px dotted #ff9900;
+        }
+        .card-content {
+            height: 100%;
+            border: 1px solid #ccc;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding-top: 25px;
+            box-sizing: border-box;
+        }
+        .avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background-color: #333;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 23px;
+            font-weight: bold;
+        }
+        .name {
+            font-size: 18;
+            font-weight: bold;
+
+        }
+        .job {
+            color: #666;
+            font-size: 16px;
+        }
+        .follow-outline {
+            border: 2px solid #ff2864;
+            padding: 4px;
+        }
+        .follow-button {
+            width: 120px;
+            height: 42px;
+            background-color: white;
+            border: 2px solid #444;
+            font-size: 14px;
+            cursor: pointer;
+        }
+        @media (max-width: 600px) {
+            body {
+                padding: 20px 12px;
+            }
+            h1 {
+                font-size: 25px;
+            }
+            .section {
+                padding: 20px 15px;
+            }
+            .outline-container {
+                gap: 16px;
+            }
+            .team-container {
+                justify-content: center;
+            }
+            .box-model {
+                max-width: 100%;
+                padding: 12px;
+            }
+            .border-box {
+                padding: 15px;
+            }
+            .content {
+                width: 100%;
+                min-width: 200px;
+            }
+            .calculation {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>CSS Task 10/10/2026</h1>
+    <div class="section">
+        <h2>Part 1 — Outlines</h2>
+        <div class="outline-container">
+            <div class="outline-box dotted">nöqteli</div>
+            <div class="outline-box dashed">xet xet</div>
+            <div class="outline-box solid">bütöv</div>
+            <div class="outline-box double">iki xett</div>
+            <div class="outline-box groove">bütöv groove</div>
+            <div class="outline-box ridge">ridge</div>
+            <div class="outline-box inset">inset</div>
+            <div class="outline-box outset">outset</div>
+        </div>
+    </div>
+    <div class="section">
+        <h2>Part 2 — Boxs</h2>
+        <div class="box-model">
+            <div class="border-box">
+                <div class="content">
+                    300 × 80
+                </div>
+            </div>
+        </div>
+        <p class="calculation">
+            Total width = 20 + 5 + 25 + 300 + 25 + 5 + 20 =
+            <strong>400px</strong>
+        </p>
+    </div>
+    <div class="section">
+        <h2>Part 3 — Cards</h2>
+        <div class="team-container">
+            <div class="team-card card-green">
+                <div class="card-content">
+                    <div class="avatar">AG</div>
+                    <p class="name">Ali</p>
+                    <p class="job">PhP dev.</p>
+                    <div class="follow-outline">
+                        <button class="follow-button">Follow</button>
+                    </div>
+                </div>
+            </div>
+            <div class="team-card card-blue">
+                <div class="card-content">
+                    <div class="avatar">HH</div>
+                    <p class="name">Huseyn</p>
+                    <p class="job">ICPC</p>
+                    <div class="follow-outline">
+                        <button class="follow-button">Follow</button>
+                    </div>
+                </div>
+            </div>
+            <div class="team-card card-orange">
+                <div class="card-content">
+                    <div class="avatar">NV</div>
+                    <p class="name">Nicat</p>
+                    <p class="job">Backend Dev.</p>
+                    <div class="follow-outline">
+                        <button class="follow-button">Follow</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
